@@ -1,0 +1,4003 @@
+[
+  {
+    "id": "p0000",
+    "es": "¿Me podrías echar una mano con esto un momento?",
+    "en": "Could you give me a hand with this for a moment?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0001",
+    "es": "Si no te importa, ¿me pasas la sal?",
+    "en": "If you don't mind, could you pass the salt?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0002",
+    "es": "¿Te importaría bajar un poco la música?",
+    "en": "Would you mind turning the music down a bit?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0003",
+    "es": "¿Me dejas mirar un segundo?",
+    "en": "Can I take a quick look?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0004",
+    "es": "Cuando puedas, ¿me mandas el archivo?",
+    "en": "When you can, will you send me the file?",
+    "level": "medium",
+    "tags": [
+      "request",
+      "work"
+    ]
+  },
+  {
+    "id": "p0005",
+    "es": "No hace falta que vengas si estás liado.",
+    "en": "You don't need to come if you're swamped.",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0006",
+    "es": "¿Me podrías repetir eso un poco más despacio?",
+    "en": "Could you repeat that a bit more slowly?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0007",
+    "es": "Perdona que te interrumpa, ¿tienes un minuto?",
+    "en": "Sorry to interrupt — do you have a minute?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0008",
+    "es": "¿Me echas un vistazo a este mensaje antes de enviarlo?",
+    "en": "Can you glance at this message before I send it?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0009",
+    "es": "Si no es molestia, ¿me dejas el cargador?",
+    "en": "If it's no trouble, can I borrow the charger?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0010",
+    "es": "¿Podemos dejarlo para mañana? Hoy no me da la vida.",
+    "en": "Can we leave it for tomorrow? I can't fit it in today.",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0011",
+    "es": "¿Me confirmas cuando lo tengas listo?",
+    "en": "Will you confirm when you have it ready?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0012",
+    "es": "¿Te viene bien si te llamo más tarde?",
+    "en": "Does it work if I call you later?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0013",
+    "es": "¿Me dejas terminar la frase?",
+    "en": "Let me finish the sentence?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0014",
+    "es": "¿Puedes hablar un poco más alto? Casi no te oigo.",
+    "en": "Can you speak a little louder? I can barely hear you.",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0015",
+    "es": "La verdad es que no estoy del todo convencido.",
+    "en": "Honestly, I'm not entirely convinced.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0016",
+    "es": "A mí me parece bien, siempre y cuando acabemos a tiempo.",
+    "en": "Works for me, as long as we finish on time.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0017",
+    "es": "No me convence del todo esa explicación.",
+    "en": "That explanation doesn't fully convince me.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0018",
+    "es": "Tienes razón en parte, pero no del todo.",
+    "en": "You're partly right, but not entirely.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0019",
+    "es": "Me da la impresión de que algo no cuadra.",
+    "en": "I get the feeling something doesn't add up.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0020",
+    "es": "Sinceramente, esperaba algo mejor.",
+    "en": "Honestly, I expected something better.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0021",
+    "es": "Desde mi punto de vista, vale la pena intentarlo.",
+    "en": "From my point of view, it's worth trying.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0022",
+    "es": "No estoy de acuerdo con cómo se manejó esto.",
+    "en": "I don't agree with how this was handled.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0023",
+    "es": "Me parece una exageración, con todo respeto.",
+    "en": "It seems like an exaggeration, with all due respect.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0024",
+    "es": "Al final del día, lo que importa es que salga bien.",
+    "en": "At the end of the day, what matters is that it turns out well.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0025",
+    "es": "No es para tanto; se puede arreglar.",
+    "en": "It's not that big a deal; it can be fixed.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0026",
+    "es": "Me da igual lo que digan los demás.",
+    "en": "I don't care what other people say.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0027",
+    "es": "Creo que nos estamos complicando la vida.",
+    "en": "I think we're overcomplicating things.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0028",
+    "es": "No me hace mucha gracia la idea.",
+    "en": "I'm not too keen on the idea.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0029",
+    "es": "Me parece razonable lo que propones.",
+    "en": "What you're proposing seems reasonable.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0030",
+    "es": "¿Qué te parece si lo dejamos para la semana que viene?",
+    "en": "How about we leave it for next week?",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0031",
+    "es": "En cuanto llegue a casa, te llamo.",
+    "en": "As soon as I get home, I'll call you.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0032",
+    "es": "Vamos a quedar a las ocho delante del cine.",
+    "en": "We'll meet at eight in front of the movie theater.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0033",
+    "es": "Si quieres, te dejo en casa al volver.",
+    "en": "If you want, I can drop you off on the way back.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0034",
+    "es": "No veo la hora de que lleguen las vacaciones.",
+    "en": "I can't wait for vacation to get here.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0035",
+    "es": "Llevo semanas intentando sacar tiempo para esto.",
+    "en": "I've been trying for weeks to make time for this.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0036",
+    "es": "Hoy no me apetece nada salir.",
+    "en": "I don't feel like going out at all today.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0037",
+    "es": "¿Te apetece que organicemos algo el sábado?",
+    "en": "Do you feel like organizing something for Saturday?",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0038",
+    "es": "Si no llueve, salimos por la mañana.",
+    "en": "If it doesn't rain, we'll go out in the morning.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0039",
+    "es": "Todavía no he decidido si voy o no.",
+    "en": "I still haven't decided whether I'm going or not.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0040",
+    "es": "Me pillaste en mal momento; ¿te devuelvo la llamada?",
+    "en": "You caught me at a bad time — can I call you back?",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0041",
+    "es": "Dejémoslo por hoy y mañana lo retomamos.",
+    "en": "Let's leave it for today and pick it up tomorrow.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0042",
+    "es": "¿Te viene bien el jueves por la tarde?",
+    "en": "Does Thursday afternoon work for you?",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0043",
+    "es": "A lo mejor llego un poco tarde por el tráfico.",
+    "en": "I might be a bit late because of traffic.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0044",
+    "es": "No creo que me dé tiempo antes de las cinco.",
+    "en": "I don't think I'll have time before five.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0045",
+    "es": "¿Podemos retrasar la reunión media hora?",
+    "en": "Can we push the meeting back half an hour?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0046",
+    "es": "Tengo que entregar el informe antes del mediodía.",
+    "en": "I have to turn in the report before noon.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0047",
+    "es": "No pude entrar a la videollamada por un fallo técnico.",
+    "en": "I couldn't get into the video call because of a technical glitch.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0048",
+    "es": "¿Me pasas la versión actualizada del archivo?",
+    "en": "Can you send me the updated version of the file?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0049",
+    "es": "El cliente pidió un cambio de última hora.",
+    "en": "The client asked for a last-minute change.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0050",
+    "es": "Estamos cortos de personal esta semana.",
+    "en": "We're short-staffed this week.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0051",
+    "es": "Voy a tener que quedarme hasta tarde.",
+    "en": "I'm going to have to stay late.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0052",
+    "es": "¿Me incluyes en la cadena de correos?",
+    "en": "Can you include me on the email thread?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0053",
+    "es": "Todavía estoy esperando respuesta del proveedor.",
+    "en": "I'm still waiting for a reply from the supplier.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0054",
+    "es": "No me da tiempo a revisarlo todo antes de la presentación.",
+    "en": "I don't have time to review everything before the presentation.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0055",
+    "es": "¿Quién se encarga de preparar la agenda?",
+    "en": "Who's taking care of preparing the agenda?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0056",
+    "es": "Acabo de reenviar el enlace por si no te llegó.",
+    "en": "I just resent the link in case you didn't get it.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0057",
+    "es": "¿Estás en silencio o se te cortó el audio?",
+    "en": "Are you on mute, or did your audio drop?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0058",
+    "es": "¿Me puedes compartir pantalla un segundo?",
+    "en": "Can you share your screen for a second?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0059",
+    "es": "Lo dejé en el chat del equipo.",
+    "en": "I left it in the team chat.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0060",
+    "es": "¿Tienes un hueco mañana para hablarlo?",
+    "en": "Do you have a slot tomorrow to talk it through?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0061",
+    "es": "Me pidieron que cubriera el turno de alguien.",
+    "en": "They asked me to cover someone else's shift.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0062",
+    "es": "Vamos a tener que recortar un poco el presupuesto.",
+    "en": "We're going to have to trim the budget a bit.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0063",
+    "es": "No me había llegado la invitación al calendario.",
+    "en": "I hadn't gotten the calendar invite.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0064",
+    "es": "¿Me mandas un resumen por escrito, por favor?",
+    "en": "Can you send me a written summary, please?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0065",
+    "es": "Te escribo por aquí porque no me cojes el teléfono.",
+    "en": "I'm texting because you're not picking up the phone.",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0066",
+    "es": "¿Me pasas la ubicación por el chat?",
+    "en": "Can you send me the location in the chat?",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0067",
+    "es": "Se me ha colgado el móvil otra vez.",
+    "en": "My phone froze again.",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0068",
+    "es": "No me carga la página; ¿te pasa a ti también?",
+    "en": "The page won't load — is it happening to you too?",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0069",
+    "es": "Acabo de ver tu mensaje; ahora te contesto con calma.",
+    "en": "I just saw your message; I'll reply properly in a minute.",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0070",
+    "es": "¿Estás en línea un momento?",
+    "en": "Are you online for a second?",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0071",
+    "es": "Te dejé un audio porque era más rápido.",
+    "en": "I left you a voice note because it was faster.",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0072",
+    "es": "No me llega la verificación por SMS.",
+    "en": "I'm not getting the SMS verification.",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0073",
+    "es": "¿Me agregas al grupo, por favor?",
+    "en": "Can you add me to the group, please?",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0074",
+    "es": "Borra eso antes de que lo vea alguien.",
+    "en": "Delete that before someone sees it.",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0075",
+    "es": "Lo busqué en internet y salen mil opiniones distintas.",
+    "en": "I looked it up online and there are a thousand different opinions.",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0076",
+    "es": "¿Me pasas el enlace otra vez? Se me perdió.",
+    "en": "Send me the link again? I lost it.",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0077",
+    "es": "Tengo la batería al cinco por ciento.",
+    "en": "My battery's at five percent.",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0078",
+    "es": "No me funciona el Wi‑Fi de la casa.",
+    "en": "The home Wi‑Fi isn't working for me.",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0079",
+    "es": "¿Te llegó el correo o se fue a spam?",
+    "en": "Did you get the email, or did it go to spam?",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0080",
+    "es": "No te lo tomes a mal, pero no estoy de acuerdo.",
+    "en": "Don't take this the wrong way, but I don't agree.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0081",
+    "es": "No es que no quiera; es que ahora mismo no puedo.",
+    "en": "It's not that I don't want to; it's that I can't right now.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0082",
+    "es": "Me cuesta creerlo todavía.",
+    "en": "I'm still having a hard time believing it.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0083",
+    "es": "Me quedé sin palabras cuando me lo contaron.",
+    "en": "I was speechless when they told me.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0084",
+    "es": "No me siento cómodo hablando de eso aquí.",
+    "en": "I don't feel comfortable talking about that here.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0085",
+    "es": "Me da vergüenza admitirlo, pero no lo sabía.",
+    "en": "I'm embarrassed to admit it, but I didn't know.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0086",
+    "es": "Si te soy sincero, no lo veo tan claro.",
+    "en": "If I'm honest with you, I don't see it that clearly.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0087",
+    "es": "No quiero que se malinterprete mi silencio.",
+    "en": "I don't want my silence to be misread.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0088",
+    "es": "Me equivoqué y lo asumo.",
+    "en": "I was wrong and I own it.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0089",
+    "es": "No hace falta que te disculpes tanto; no pasa nada.",
+    "en": "You don't need to apologize so much; it's fine.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0090",
+    "es": "Me pilló por sorpresa tu reacción.",
+    "en": "Your reaction caught me off guard.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0091",
+    "es": "Estoy entre la espada y la pared con esto.",
+    "en": "I'm between a rock and a hard place with this.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0092",
+    "es": "No quiero presionarte, pero necesito una respuesta.",
+    "en": "I don't want to pressure you, but I need an answer.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0093",
+    "es": "Si cambias de opinión, aquí estoy.",
+    "en": "If you change your mind, I'm here.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0094",
+    "es": "Me costó mucho pedir ayuda.",
+    "en": "It was hard for me to ask for help.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0095",
+    "es": "No me di cuenta de que la reunión era hoy.",
+    "en": "I didn't realize the meeting was today.",
+    "level": "medium",
+    "tags": [
+      "memory"
+    ]
+  },
+  {
+    "id": "p0096",
+    "es": "Se me olvidó por completo avisar.",
+    "en": "I completely forgot to let anyone know.",
+    "level": "medium",
+    "tags": [
+      "memory"
+    ]
+  },
+  {
+    "id": "p0097",
+    "es": "Ahora caigo: por eso no me contestabas.",
+    "en": "It just clicked — that's why you weren't answering.",
+    "level": "medium",
+    "tags": [
+      "memory"
+    ]
+  },
+  {
+    "id": "p0098",
+    "es": "No me había fijado en ese detalle.",
+    "en": "I hadn't noticed that detail.",
+    "level": "medium",
+    "tags": [
+      "memory"
+    ]
+  },
+  {
+    "id": "p0099",
+    "es": "¿Te acuerdas de dónde dejamos las llaves?",
+    "en": "Do you remember where we left the keys?",
+    "level": "medium",
+    "tags": [
+      "memory"
+    ]
+  },
+  {
+    "id": "p0100",
+    "es": "Me sonaba de algo, pero no sabía de qué.",
+    "en": "It rang a bell, but I didn't know from where.",
+    "level": "medium",
+    "tags": [
+      "memory"
+    ]
+  },
+  {
+    "id": "p0101",
+    "es": "Acabo de darme cuenta de que dejé el móvil en casa.",
+    "en": "I just realized I left my phone at home.",
+    "level": "medium",
+    "tags": [
+      "memory"
+    ]
+  },
+  {
+    "id": "p0102",
+    "es": "No había caído en que era feriado.",
+    "en": "It hadn't occurred to me that it was a holiday.",
+    "level": "medium",
+    "tags": [
+      "memory"
+    ]
+  },
+  {
+    "id": "p0103",
+    "es": "Llevo un rato dándole vueltas y no salgo de dudas.",
+    "en": "I've been turning it over for a while and I'm still unsure.",
+    "level": "medium",
+    "tags": [
+      "memory"
+    ]
+  },
+  {
+    "id": "p0104",
+    "es": "Me suena, pero no sabría decirte el nombre.",
+    "en": "It sounds familiar, but I couldn't tell you the name.",
+    "level": "medium",
+    "tags": [
+      "memory"
+    ]
+  },
+  {
+    "id": "p0105",
+    "es": "Si hubiera sabido, te habría avisado antes.",
+    "en": "If I had known, I would have told you sooner.",
+    "level": "medium",
+    "tags": [
+      "conditional"
+    ]
+  },
+  {
+    "id": "p0106",
+    "es": "Si tuviera más tiempo, lo haría yo mismo.",
+    "en": "If I had more time, I'd do it myself.",
+    "level": "medium",
+    "tags": [
+      "conditional"
+    ]
+  },
+  {
+    "id": "p0107",
+    "es": "¿Qué harías tú en mi lugar?",
+    "en": "What would you do in my place?",
+    "level": "medium",
+    "tags": [
+      "conditional"
+    ]
+  },
+  {
+    "id": "p0108",
+    "es": "Si no fuera por el tráfico, ya estaríamos allí.",
+    "en": "If it weren't for the traffic, we'd already be there.",
+    "level": "medium",
+    "tags": [
+      "conditional"
+    ]
+  },
+  {
+    "id": "p0109",
+    "es": "Te lo prestaría si no lo necesitara yo también.",
+    "en": "I'd lend it to you if I didn't need it too.",
+    "level": "medium",
+    "tags": [
+      "conditional"
+    ]
+  },
+  {
+    "id": "p0110",
+    "es": "Si me lo hubieras pedido, te habría ayudado sin problema.",
+    "en": "If you'd asked me, I would have helped you no problem.",
+    "level": "medium",
+    "tags": [
+      "conditional"
+    ]
+  },
+  {
+    "id": "p0111",
+    "es": "Me gustaría ir, pero no creo que pueda.",
+    "en": "I'd like to go, but I don't think I can.",
+    "level": "medium",
+    "tags": [
+      "conditional"
+    ]
+  },
+  {
+    "id": "p0112",
+    "es": "Si sigues así, te vas a agotar.",
+    "en": "If you keep this up, you're going to burn out.",
+    "level": "medium",
+    "tags": [
+      "conditional"
+    ]
+  },
+  {
+    "id": "p0113",
+    "es": "Aunque llueva, salgo igual: ya lo tengo planeado.",
+    "en": "Even if it rains, I'm still going — I've already planned it.",
+    "level": "medium",
+    "tags": [
+      "conditional"
+    ]
+  },
+  {
+    "id": "p0114",
+    "es": "Si te sirve de consuelo, a mí me pasó lo mismo.",
+    "en": "If it's any comfort, the same thing happened to me.",
+    "level": "medium",
+    "tags": [
+      "conditional"
+    ]
+  },
+  {
+    "id": "p0115",
+    "es": "¿Cuánto se tarda en llegar al centro en metro?",
+    "en": "How long does it take to get downtown by metro?",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0116",
+    "es": "¿Aceptan tarjeta o solo efectivo?",
+    "en": "Do they take cards or cash only?",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0117",
+    "es": "Me cobraron de más en la cuenta.",
+    "en": "They overcharged me on the bill.",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0118",
+    "es": "¿Me podrías indicar dónde está la parada del bus?",
+    "en": "Could you point me to the bus stop?",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0119",
+    "es": "El paquete todavía no me ha llegado.",
+    "en": "The package still hasn't arrived.",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0120",
+    "es": "¿Hasta qué hora abren hoy?",
+    "en": "What time do they close today?",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0121",
+    "es": "Hay que sacar número y esperar turno.",
+    "en": "You have to take a number and wait your turn.",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0122",
+    "es": "¿Me guardas un sitio? Vuelvo en cinco minutos.",
+    "en": "Can you hold my spot? I'll be back in five minutes.",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0123",
+    "es": "No encuentro aparcamiento por ninguna parte.",
+    "en": "I can't find parking anywhere.",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0124",
+    "es": "¿Me haces el favor de firmar aquí?",
+    "en": "Could you do me a favor and sign here?",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0125",
+    "es": "La fila no se mueve nada.",
+    "en": "The line isn't moving at all.",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0126",
+    "es": "¿Viene incluido el servicio o va aparte?",
+    "en": "Is the tip included or is it separate?",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0127",
+    "es": "Me equivoqué de dirección por completo.",
+    "en": "I got the address completely wrong.",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0128",
+    "es": "¿Hay Wi‑Fi para clientes?",
+    "en": "Is there Wi‑Fi for customers?",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0129",
+    "es": "¿Me puedes hacer una factura, por favor?",
+    "en": "Can you make me a receipt/invoice, please?",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0130",
+    "es": "Hacía mucho que no nos veíamos.",
+    "en": "It had been a long time since we saw each other.",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0131",
+    "es": "Me lo pasé genial anoche; gracias por invitarme.",
+    "en": "I had a great time last night — thanks for inviting me.",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0132",
+    "es": "No pude ir porque me sentía fatal.",
+    "en": "I couldn't go because I felt awful.",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0133",
+    "es": "¿Me presentas a tus amigos?",
+    "en": "Will you introduce me to your friends?",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0134",
+    "es": "No hace falta que traigas nada; ya está todo listo.",
+    "en": "You don't need to bring anything; everything's already set.",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0135",
+    "es": "Me dio mucha pena no poder acompañarte.",
+    "en": "I was really sorry I couldn't go with you.",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0136",
+    "es": "¿Conoces a alguien que recomiende un buen dentista?",
+    "en": "Do you know anyone who can recommend a good dentist?",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0137",
+    "es": "Si quieres, pasamos a recogerte.",
+    "en": "If you want, we can swing by and pick you up.",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0138",
+    "es": "No te levantes; yo abro.",
+    "en": "Don't get up; I'll get the door.",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0139",
+    "es": "¿Os parece si pedimos otra ronda?",
+    "en": "Shall we order another round?",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0140",
+    "es": "Me tienes que contar bien lo que pasó.",
+    "en": "You have to tell me properly what happened.",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0141",
+    "es": "No te rayes: no es para tanto.",
+    "en": "Don't stress — it's not that serious.",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0142",
+    "es": "¿Te parece si cambiamos de tema?",
+    "en": "Mind if we change the subject?",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0143",
+    "es": "Me alegra un montón que hayas podido venir.",
+    "en": "I'm so glad you could make it.",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0144",
+    "es": "Nos vemos luego, ¡cuídate!",
+    "en": "See you later — take care!",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0145",
+    "es": "Apenas he dormido esta noche.",
+    "en": "I barely slept last night.",
+    "level": "medium",
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "p0146",
+    "es": "Estoy hecho polvo; necesito un respiro.",
+    "en": "I'm wiped out; I need a breather.",
+    "level": "medium",
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "p0147",
+    "es": "Me está empezando a doler la cabeza.",
+    "en": "My head's starting to hurt.",
+    "level": "medium",
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "p0148",
+    "es": "Creo que me está contagiando el resfriado.",
+    "en": "I think I'm catching the cold.",
+    "level": "medium",
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "p0149",
+    "es": "No estoy para salir hoy; mejor me quedo.",
+    "en": "I'm not up for going out today; I'd better stay in.",
+    "level": "medium",
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "p0150",
+    "es": "¿Te encuentras mejor que ayer?",
+    "en": "Are you feeling better than yesterday?",
+    "level": "medium",
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "p0151",
+    "es": "Me cuesta concentrarme cuando estoy tan cansado.",
+    "en": "I have a hard time focusing when I'm this tired.",
+    "level": "medium",
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "p0152",
+    "es": "Voy a tomarme un café o no llego a la tarde.",
+    "en": "I'm going to grab a coffee or I won't make it through the afternoon.",
+    "level": "medium",
+    "tags": [
+      "health"
+    ]
+  },
+  {
+    "id": "p0153",
+    "es": "Eso me salió por un ojo de la cara.",
+    "en": "That cost me an arm and a leg.",
+    "level": "medium",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "p0154",
+    "es": "¿Nos dividimos la cuenta a medias?",
+    "en": "Shall we split the bill fifty-fifty?",
+    "level": "medium",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "p0155",
+    "es": "No me alcanza este mes si gasto más.",
+    "en": "I can't stretch it this month if I spend more.",
+    "level": "medium",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "p0156",
+    "es": "¿Está en oferta o es el precio normal?",
+    "en": "Is it on sale or is that the regular price?",
+    "level": "medium",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "p0157",
+    "es": "Me devolvieron el dinero sin problema.",
+    "en": "They refunded me no problem.",
+    "level": "medium",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "p0158",
+    "es": "¿Me puedes transferir lo que te debí?",
+    "en": "Can you transfer what I owed you?",
+    "level": "medium",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "p0159",
+    "es": "No traigo efectivo encima.",
+    "en": "I don't have cash on me.",
+    "level": "medium",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "p0160",
+    "es": "Vale más de lo que pensaba.",
+    "en": "It's worth more than I thought.",
+    "level": "medium",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "id": "p0161",
+    "es": "No te hagas el loco: sabes de qué hablo.",
+    "en": "Don't play dumb — you know what I'm talking about.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0162",
+    "es": "Al final costó un ojo de la cara.",
+    "en": "In the end it cost an arm and a leg.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0163",
+    "es": "Más vale prevenir que lamentar.",
+    "en": "Better safe than sorry.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0164",
+    "es": "Eso es pan comido para ti.",
+    "en": "That's a piece of cake for you.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0165",
+    "es": "Me estás tomando el pelo, ¿verdad?",
+    "en": "You're pulling my leg, right?",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0166",
+    "es": "Está lloviendo a cántaros.",
+    "en": "It's pouring / raining cats and dogs.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0167",
+    "es": "No le des más vueltas: ya está decidido.",
+    "en": "Stop overthinking it — it's already decided.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0168",
+    "es": "Estamos en las mismas: nadie sabe qué hacer.",
+    "en": "We're in the same boat: nobody knows what to do.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0169",
+    "es": "No hay mal que por bien no venga.",
+    "en": "Every cloud has a silver lining.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0170",
+    "es": "Me dejaste con la miel en los labios.",
+    "en": "You left me hanging (wanting more).",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0171",
+    "es": "Eso me suena a chino.",
+    "en": "That's all Greek to me.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0172",
+    "es": "No es oro todo lo que reluce.",
+    "en": "All that glitters is not gold.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0173",
+    "es": "Para que nos entendamos: no es un no definitivo.",
+    "en": "Just so we're clear: it's not a hard no.",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0174",
+    "es": "No me malinterpretes; solo pido claridad.",
+    "en": "Don't get me wrong; I'm only asking for clarity.",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0175",
+    "es": "Si te soy franco, no esperaba esa respuesta.",
+    "en": "Frankly, I wasn't expecting that answer.",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0176",
+    "es": "Lo que pasa es que no me avisaron a tiempo.",
+    "en": "The thing is they didn't tell me in time.",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0177",
+    "es": "Por si acaso, te dejo el número por escrito.",
+    "en": "Just in case, I'll leave you the number in writing.",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0178",
+    "es": "En cuanto a eso, todavía no hay novedades.",
+    "en": "As for that, there's no news yet.",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0179",
+    "es": "Dicho sea de paso, el plazo se adelantó.",
+    "en": "By the way, the deadline was moved up.",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0180",
+    "es": "Resumiendo: necesitamos una decisión hoy.",
+    "en": "To sum up: we need a decision today.",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0181",
+    "es": "Corrígeme si me equivoco.",
+    "en": "Correct me if I'm wrong.",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0182",
+    "es": "¿Me sigues o voy muy rápido?",
+    "en": "Are you with me, or am I going too fast?",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0183",
+    "es": "Déjame ver si entendí bien.",
+    "en": "Let me see if I understood correctly.",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0184",
+    "es": "O sea, ¿que no vas a poder venir?",
+    "en": "So you're saying you won't be able to come?",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0185",
+    "es": "No es por criticar, pero hay una forma más simple.",
+    "en": "Not to criticize, but there's a simpler way.",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0186",
+    "es": "Con el debido respeto, no comparto esa idea.",
+    "en": "With all due respect, I don't share that view.",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0187",
+    "es": "Vamos a ser realistas: no da tiempo a hacerlo todo.",
+    "en": "Let's be realistic: there isn't time to do everything.",
+    "level": "medium",
+    "tags": [
+      "discourse"
+    ]
+  },
+  {
+    "id": "p0188",
+    "es": "Llevo todo el día dándole vueltas al asunto.",
+    "en": "I've been turning the matter over in my head all day.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0189",
+    "es": "No me esperaba una respuesta tan rápida.",
+    "en": "I wasn't expecting such a quick reply.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0190",
+    "es": "¿Me dejas pensarlo un par de días?",
+    "en": "Can you let me think it over for a couple of days?",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0191",
+    "es": "Cuando salgas, ¿puedes tirar la basura?",
+    "en": "When you go out, can you take out the trash?",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0192",
+    "es": "Todavía no me he acostumbrado al nuevo horario.",
+    "en": "I still haven't gotten used to the new schedule.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0193",
+    "es": "¿Te parece si lo dejamos en un punto medio?",
+    "en": "How about we meet in the middle?",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0194",
+    "es": "No me gusta dejar las cosas a medias.",
+    "en": "I don't like leaving things half-finished.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0195",
+    "es": "En cuanto tenga novedades, te escribo.",
+    "en": "As soon as I have news, I'll write you.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0196",
+    "es": "No hace falta que vengas corriendo; no es urgente.",
+    "en": "You don't need to rush over; it's not urgent.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0197",
+    "es": "Creo que nos estamos desviando del tema.",
+    "en": "I think we're getting off topic.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0198",
+    "es": "Me da la impresión de que no te lo tomaste bien.",
+    "en": "I get the impression you didn't take it well.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0199",
+    "es": "Si no te sirve, me dices y buscamos otra solución.",
+    "en": "If it doesn't work for you, tell me and we'll find another solution.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0200",
+    "es": "No me había percatado de ese detalle.",
+    "en": "I hadn't picked up on that detail.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0201",
+    "es": "¿Puedes adelantarme un resumen por mensaje?",
+    "en": "Can you send me a quick summary by message?",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0202",
+    "es": "Al final salió mejor de lo que esperábamos.",
+    "en": "In the end it turned out better than we expected.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0203",
+    "es": "No me había planteado esa posibilidad.",
+    "en": "I hadn't considered that possibility.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0204",
+    "es": "Si te parece, yo me encargo de la parte técnica.",
+    "en": "If you're good with it, I'll handle the technical side.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0205",
+    "es": "¿Hay alguna forma de acelerar el proceso?",
+    "en": "Is there any way to speed up the process?",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0206",
+    "es": "No estoy en condiciones de decidirlo ahora mismo.",
+    "en": "I'm not in a position to decide right now.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0207",
+    "es": "Cuando termines, ¿me mandas una copia?",
+    "en": "When you finish, will you send me a copy?",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0208",
+    "es": "No quiero sonar insistente, pero necesito saber algo.",
+    "en": "I don't want to sound pushy, but I need to know something.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0209",
+    "es": "Me parece que no estamos en la misma página.",
+    "en": "I think we're not on the same page.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0210",
+    "es": "Si surge un imprevisto, avísame enseguida.",
+    "en": "If something unexpected comes up, let me know right away.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0211",
+    "es": "¿Te parece justo lo que están pidiendo?",
+    "en": "Do you think what they're asking is fair?",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0212",
+    "es": "No quiero que se te olvide lo que hablamos.",
+    "en": "I don't want you to forget what we talked about.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0213",
+    "es": "Me alegra saber que todo salió bien.",
+    "en": "I'm glad to hear everything turned out well.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0214",
+    "es": "¿Me dejas un minuto para terminar este correo?",
+    "en": "Can you give me a minute to finish this email?",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0215",
+    "es": "Prefiero no precipitarme sin necesidad.",
+    "en": "I'd rather not rush without needing to.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0216",
+    "es": "No veo inconveniente en probar esa opción.",
+    "en": "I see no problem with trying that option.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0217",
+    "es": "¿Podemos retomar esto cuando estemos más calmados?",
+    "en": "Can we pick this up when we're calmer?",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0218",
+    "es": "¿Pedimos para compartir o cada uno lo suyo?",
+    "en": "Shall we order to share or each get our own?",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0219",
+    "es": "¿Me traes la cuenta cuando puedas, por favor?",
+    "en": "Could you bring the check when you can, please?",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0220",
+    "es": "Esto no es lo que pedí.",
+    "en": "This isn't what I ordered.",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0221",
+    "es": "¿Está muy picante o se puede pedir?",
+    "en": "Is it very spicy, or is it manageable?",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0222",
+    "es": "¿Tienen algo sin gluten / sin lactosa?",
+    "en": "Do you have anything gluten-free / lactose-free?",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0223",
+    "es": "¿Reservaste mesa o entramos a ver?",
+    "en": "Did you book a table, or should we just walk in?",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0224",
+    "es": "Yo invito esta vez; tú invitas la próxima.",
+    "en": "This one's on me; you get the next.",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0225",
+    "es": "¿Me pones un café para llevar?",
+    "en": "Can I get a coffee to go?",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0226",
+    "es": "La comida tardó una eternidad en salir.",
+    "en": "The food took forever to come out.",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0227",
+    "es": "¿Probamos el plato del día?",
+    "en": "Shall we try the daily special?",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0228",
+    "es": "Perdí la conexión y tuve que esperar tres horas.",
+    "en": "I missed the connection and had to wait three hours.",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0229",
+    "es": "¿Dónde se sacan los billetes de tren?",
+    "en": "Where do you get train tickets?",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0230",
+    "es": "El hotel estaba más lejos del centro de lo que pensaba.",
+    "en": "The hotel was farther from downtown than I thought.",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0231",
+    "es": "¿Me podrías llamar un taxi, por favor?",
+    "en": "Could you call me a taxi, please?",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0232",
+    "es": "Tuve que hacer escala en Madrid.",
+    "en": "I had to connect in Madrid.",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0233",
+    "es": "No encuentro mi puerta de embarque.",
+    "en": "I can't find my boarding gate.",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0234",
+    "es": "¿Este autobús me deja cerca de la plaza?",
+    "en": "Does this bus drop me near the square?",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0235",
+    "es": "Me han extraviado la maleta.",
+    "en": "They've lost my suitcase.",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0236",
+    "es": "¿Hay algún cajero por aquí cerca?",
+    "en": "Is there an ATM around here?",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0237",
+    "es": "¿Me sella el pasaporte aquí o más adelante?",
+    "en": "Do they stamp the passport here or further on?",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0238",
+    "es": "¿Cómo se dice esto en español más natural?",
+    "en": "How do you say this in more natural Spanish?",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0239",
+    "es": "¿Se usa mucho esta expresión todavía?",
+    "en": "Is this expression still used a lot?",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0240",
+    "es": "Me suena formal; ¿se dice también en la calle?",
+    "en": "It sounds formal — do people also say it casually?",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0241",
+    "es": "¿Me lo puedes poner en un ejemplo?",
+    "en": "Can you put that in an example for me?",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0242",
+    "es": "No capté la última parte; ¿me la repites?",
+    "en": "I didn't catch the last part; can you repeat it?",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0243",
+    "es": "¿Hablo demasiado lento o se entiende bien?",
+    "en": "Am I speaking too slowly, or is it clear enough?",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0244",
+    "es": "Prefiero practicar frases enteras, no solo palabras.",
+    "en": "I prefer practicing whole phrases, not just words.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0245",
+    "es": "¿Eso se dice igual en España y en México?",
+    "en": "Is that said the same in Spain and in Mexico?",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0246",
+    "es": "¿Me puedes adelantar un borrador aunque no esté perfecto?",
+    "en": "Can you send me a draft even if it's not perfect?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0247",
+    "es": "Lo subí a la carpeta compartida.",
+    "en": "I uploaded it to the shared folder.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0248",
+    "es": "¿Quedamos en una videollamada o basta con un correo?",
+    "en": "Shall we do a video call, or is email enough?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0249",
+    "es": "No me llegó la notificación del sistema.",
+    "en": "I didn't get the system notification.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0250",
+    "es": "¿Quién tiene la última versión?",
+    "en": "Who has the latest version?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0251",
+    "es": "Hay que priorizar lo urgente y dejar lo demás para después.",
+    "en": "We need to prioritize what's urgent and leave the rest for later.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0252",
+    "es": "¿Me das feedback honesto, sin filtros?",
+    "en": "Can you give me honest feedback, no sugarcoating?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0253",
+    "es": "Esto se sale un poco de mi área, pero lo miro.",
+    "en": "This is a bit outside my area, but I'll look at it.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0254",
+    "es": "¿Podemos acotar el alcance? Si no, no llegamos.",
+    "en": "Can we narrow the scope? Otherwise we won't make it.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0255",
+    "es": "Te dejo comentarios en el documento en vez de por chat.",
+    "en": "I'll leave comments in the doc instead of in chat.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0256",
+    "es": "Hoy no apetece ni sacar la basura con este frío.",
+    "en": "With this cold you don't even feel like taking out the trash.",
+    "level": "medium",
+    "tags": [
+      "smalltalk"
+    ]
+  },
+  {
+    "id": "p0257",
+    "es": "Por fin paró de llover.",
+    "en": "It finally stopped raining.",
+    "level": "medium",
+    "tags": [
+      "smalltalk"
+    ]
+  },
+  {
+    "id": "p0258",
+    "es": "Hace un calor que no se aguanta.",
+    "en": "It's unbearably hot.",
+    "level": "medium",
+    "tags": [
+      "smalltalk"
+    ]
+  },
+  {
+    "id": "p0259",
+    "es": "El tiempo no sabe lo que quiere esta semana.",
+    "en": "The weather can't make up its mind this week.",
+    "level": "medium",
+    "tags": [
+      "smalltalk"
+    ]
+  },
+  {
+    "id": "p0260",
+    "es": "Menos mal que traje chaqueta.",
+    "en": "Good thing I brought a jacket.",
+    "level": "medium",
+    "tags": [
+      "smalltalk"
+    ]
+  },
+  {
+    "id": "p0261",
+    "es": "Estoy de acuerdo en lo general, no en los detalles.",
+    "en": "I agree in general, not on the details.",
+    "level": "medium",
+    "tags": [
+      "agree"
+    ]
+  },
+  {
+    "id": "p0262",
+    "es": "Puedo vivir con eso.",
+    "en": "I can live with that.",
+    "level": "medium",
+    "tags": [
+      "agree"
+    ]
+  },
+  {
+    "id": "p0263",
+    "es": "Trato hecho.",
+    "en": "It's a deal.",
+    "level": "medium",
+    "tags": [
+      "agree"
+    ]
+  },
+  {
+    "id": "p0264",
+    "es": "No me opongo, pero con condiciones.",
+    "en": "I'm not against it, but with conditions.",
+    "level": "medium",
+    "tags": [
+      "agree"
+    ]
+  },
+  {
+    "id": "p0265",
+    "es": "Prefiero que lo pensemos un poco más.",
+    "en": "I'd rather we think it over a bit more.",
+    "level": "medium",
+    "tags": [
+      "agree"
+    ]
+  },
+  {
+    "id": "p0266",
+    "es": "Si todos están de acuerdo, tiramos para adelante.",
+    "en": "If everyone's on board, we move ahead.",
+    "level": "medium",
+    "tags": [
+      "agree"
+    ]
+  },
+  {
+    "id": "p0267",
+    "es": "No me cierra del todo, pero lo intento.",
+    "en": "It doesn't fully sit right with me, but I'll try.",
+    "level": "medium",
+    "tags": [
+      "agree"
+    ]
+  },
+  {
+    "id": "p0268",
+    "es": "Me sumo, siempre que no se alargue mucho.",
+    "en": "I'm in, as long as it doesn't drag on.",
+    "level": "medium",
+    "tags": [
+      "agree"
+    ]
+  },
+  {
+    "id": "p0269",
+    "es": "Perdona el retraso; el tráfico estaba imposible.",
+    "en": "Sorry for the delay; the traffic was impossible.",
+    "level": "medium",
+    "tags": [
+      "polite"
+    ]
+  },
+  {
+    "id": "p0270",
+    "es": "Te agradezco un montón que te hayas tomado el tiempo.",
+    "en": "I really appreciate you taking the time.",
+    "level": "medium",
+    "tags": [
+      "polite"
+    ]
+  },
+  {
+    "id": "p0271",
+    "es": "Disculpa si soné cortante antes; no era la intención.",
+    "en": "Sorry if I sounded curt earlier; that wasn't the intention.",
+    "level": "medium",
+    "tags": [
+      "polite"
+    ]
+  },
+  {
+    "id": "p0272",
+    "es": "Gracias de antemano por la ayuda.",
+    "en": "Thanks in advance for the help.",
+    "level": "medium",
+    "tags": [
+      "polite"
+    ]
+  },
+  {
+    "id": "p0273",
+    "es": "No sabes cuánto me ayuda esto.",
+    "en": "You have no idea how much this helps me.",
+    "level": "medium",
+    "tags": [
+      "polite"
+    ]
+  },
+  {
+    "id": "p0274",
+    "es": "Perdona la molestia.",
+    "en": "Sorry for the bother.",
+    "level": "medium",
+    "tags": [
+      "polite"
+    ]
+  },
+  {
+    "id": "p0275",
+    "es": "Mil gracias; me salvaste el día.",
+    "en": "Thanks a million — you saved my day.",
+    "level": "medium",
+    "tags": [
+      "polite"
+    ]
+  },
+  {
+    "id": "p0276",
+    "es": "¿Me echas un cable con la mudanza el sábado?",
+    "en": "Can you give me a hand with the move on Saturday?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0277",
+    "es": "¿Me guardas un secreto?",
+    "en": "Can you keep a secret for me?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0278",
+    "es": "¿Me avisas cuando salgas?",
+    "en": "Will you let me know when you leave?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0279",
+    "es": "¿Me recuerdas que compre pan al volver?",
+    "en": "Remind me to buy bread on the way back?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0280",
+    "es": "¿Me dejas tu asiento un segundo? Vuelvo ya.",
+    "en": "Can I take your seat a second? I'll be right back.",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0281",
+    "es": "¿Me pasas el contacto de esa persona?",
+    "en": "Can you pass me that person's contact?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0282",
+    "es": "¿Me haces el favor de no decírselo todavía?",
+    "en": "Would you do me a favor and not tell them yet?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0283",
+    "es": "Total, que al final no se hizo nada de lo planeado.",
+    "en": "Anyway, in the end none of what we planned got done.",
+    "level": "medium",
+    "tags": [
+      "story"
+    ]
+  },
+  {
+    "id": "p0284",
+    "es": "Para no hacerte el cuento largo: salió bien.",
+    "en": "To make a long story short: it went well.",
+    "level": "medium",
+    "tags": [
+      "story"
+    ]
+  },
+  {
+    "id": "p0285",
+    "es": "Fíjate lo que me pasó ayer.",
+    "en": "Listen to what happened to me yesterday.",
+    "level": "medium",
+    "tags": [
+      "story"
+    ]
+  },
+  {
+    "id": "p0286",
+    "es": "No te vas a creer lo que me dijeron.",
+    "en": "You're not going to believe what they told me.",
+    "level": "medium",
+    "tags": [
+      "story"
+    ]
+  },
+  {
+    "id": "p0287",
+    "es": "Resulta que el problema era otro.",
+    "en": "Turns out the problem was something else.",
+    "level": "medium",
+    "tags": [
+      "story"
+    ]
+  },
+  {
+    "id": "p0288",
+    "es": "Al final del día estábamos todos agotados.",
+    "en": "By the end of the day we were all exhausted.",
+    "level": "medium",
+    "tags": [
+      "story"
+    ]
+  },
+  {
+    "id": "p0289",
+    "es": "De repente se cortó la luz en todo el edificio.",
+    "en": "Suddenly the power went out in the whole building.",
+    "level": "medium",
+    "tags": [
+      "story"
+    ]
+  },
+  {
+    "id": "p0290",
+    "es": "Encima de todo, se me mojó el teléfono.",
+    "en": "On top of everything, my phone got wet.",
+    "level": "medium",
+    "tags": [
+      "story"
+    ]
+  },
+  {
+    "id": "p0291",
+    "es": "Prefiero no hablar de eso ahora.",
+    "en": "I'd rather not talk about that right now.",
+    "level": "medium",
+    "tags": [
+      "boundary"
+    ]
+  },
+  {
+    "id": "p0292",
+    "es": "Eso se sale de lo que estoy dispuesto a hacer.",
+    "en": "That's beyond what I'm willing to do.",
+    "level": "medium",
+    "tags": [
+      "boundary"
+    ]
+  },
+  {
+    "id": "p0293",
+    "es": "Necesito un poco de espacio para pensarlo.",
+    "en": "I need a little space to think it over.",
+    "level": "medium",
+    "tags": [
+      "boundary"
+    ]
+  },
+  {
+    "id": "p0294",
+    "es": "No me pidas que mienta por ti.",
+    "en": "Don't ask me to lie for you.",
+    "level": "medium",
+    "tags": [
+      "boundary"
+    ]
+  },
+  {
+    "id": "p0295",
+    "es": "Hoy no puedo con más responsabilidades.",
+    "en": "I can't take on more responsibilities today.",
+    "level": "medium",
+    "tags": [
+      "boundary"
+    ]
+  },
+  {
+    "id": "p0296",
+    "es": "Si sigues gritando, se acaba la conversación.",
+    "en": "If you keep yelling, this conversation is over.",
+    "level": "medium",
+    "tags": [
+      "boundary"
+    ]
+  },
+  {
+    "id": "p0297",
+    "es": "Ánimo; ya queda poco.",
+    "en": "Hang in there — you're almost there.",
+    "level": "medium",
+    "tags": [
+      "support"
+    ]
+  },
+  {
+    "id": "p0298",
+    "es": "Lo estás haciendo mejor de lo que crees.",
+    "en": "You're doing better than you think.",
+    "level": "medium",
+    "tags": [
+      "support"
+    ]
+  },
+  {
+    "id": "p0299",
+    "es": "Si necesitas desahogarte, aquí estoy.",
+    "en": "If you need to vent, I'm here.",
+    "level": "medium",
+    "tags": [
+      "support"
+    ]
+  },
+  {
+    "id": "p0300",
+    "es": "No estás solo en esto.",
+    "en": "You're not alone in this.",
+    "level": "medium",
+    "tags": [
+      "support"
+    ]
+  },
+  {
+    "id": "p0301",
+    "es": "Un paso a la vez; no hace falta resolverlo todo hoy.",
+    "en": "One step at a time; you don't have to solve it all today.",
+    "level": "medium",
+    "tags": [
+      "support"
+    ]
+  },
+  {
+    "id": "p0302",
+    "es": "Confío en que vas a salir adelante.",
+    "en": "I trust you're going to get through this.",
+    "level": "medium",
+    "tags": [
+      "support"
+    ]
+  },
+  {
+    "id": "p0303",
+    "es": "¿Me lo pueden envolver para regalo?",
+    "en": "Can you gift-wrap it for me?",
+    "level": "medium",
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "p0304",
+    "es": "¿Tienen este modelo en otra talla?",
+    "en": "Do you have this model in another size?",
+    "level": "medium",
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "p0305",
+    "es": "¿Se puede devolver si no me queda bien?",
+    "en": "Can I return it if it doesn't fit?",
+    "level": "medium",
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "p0306",
+    "es": "Estoy solo mirando, gracias.",
+    "en": "I'm just looking, thanks.",
+    "level": "medium",
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "p0307",
+    "es": "¿Me hace un descuento si llevo los dos?",
+    "en": "Do I get a discount if I take both?",
+    "level": "medium",
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "p0308",
+    "es": "La cola de la caja no avanza.",
+    "en": "The checkout line isn't moving.",
+    "level": "medium",
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "p0309",
+    "es": "¿Dónde está el probador?",
+    "en": "Where's the fitting room?",
+    "level": "medium",
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "p0310",
+    "es": "Me lo llevo.",
+    "en": "I'll take it.",
+    "level": "medium",
+    "tags": [
+      "shopping"
+    ]
+  },
+  {
+    "id": "p0311",
+    "es": "Perdona el ruido de antes; ya bajamos el volumen.",
+    "en": "Sorry about the noise earlier; we already turned it down.",
+    "level": "medium",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "p0312",
+    "es": "¿Te llegó el aviso del edificio?",
+    "en": "Did you get the building notice?",
+    "level": "medium",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "p0313",
+    "es": "Se me ha ido el agua caliente otra vez.",
+    "en": "I've got no hot water again.",
+    "level": "medium",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "p0314",
+    "es": "¿Me dejas el taladro un rato?",
+    "en": "Can I borrow the drill for a bit?",
+    "level": "medium",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "p0315",
+    "es": "Hay una fuga debajo del fregadero.",
+    "en": "There's a leak under the sink.",
+    "level": "medium",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "p0316",
+    "es": "¿A qué hora recogen la basura en este barrio?",
+    "en": "What time do they pick up the trash in this neighborhood?",
+    "level": "medium",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "p0317",
+    "es": "Mira, te soy sincero.",
+    "en": "Look, I'll be straight with you.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0318",
+    "es": "No me digas eso ahora.",
+    "en": "Don't tell me that now.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0319",
+    "es": "Ya te digo yo.",
+    "en": "I'm telling you.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0320",
+    "es": "Ni idea, la verdad.",
+    "en": "No idea, honestly.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0321",
+    "es": "Pues vaya.",
+    "en": "Well, that sucks. / Oh great.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0322",
+    "es": "Qué va; no fue para tanto.",
+    "en": "Nah; it wasn't that bad.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0323",
+    "es": "Eso sí que no.",
+    "en": "Absolutely not. / No way.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0324",
+    "es": "Ya veremos.",
+    "en": "We'll see.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0325",
+    "es": "Como digas.",
+    "en": "Whatever you say. / Up to you.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0326",
+    "es": "Dale, entonces.",
+    "en": "Alright then. / Sounds good then.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0327",
+    "es": "Hecho.",
+    "en": "Done. / Deal.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0328",
+    "es": "Ni en broma.",
+    "en": "Not even as a joke. / No way.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0329",
+    "es": "Ojalá fuera tan fácil.",
+    "en": "If only it were that easy.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0330",
+    "es": "Qué se le va a hacer.",
+    "en": "What can you do.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0331",
+    "es": "Así es la vida.",
+    "en": "That's life.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0332",
+    "es": "No me jodas.",
+    "en": "You're kidding me. (strong)",
+    "level": "medium",
+    "tags": [
+      "glue",
+      "colloquial"
+    ]
+  },
+  {
+    "id": "p0333",
+    "es": "En serio, te lo juro.",
+    "en": "Seriously, I swear.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0334",
+    "es": "Me estás volviendo loco.",
+    "en": "You're driving me crazy.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0335",
+    "es": "Déjalo ya.",
+    "en": "Just drop it.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0336",
+    "es": "Suéltalo de una vez.",
+    "en": "Spit it out already.",
+    "level": "medium",
+    "tags": [
+      "glue"
+    ]
+  },
+  {
+    "id": "p0337",
+    "es": "No me ha quedado claro el último punto.",
+    "en": "The last point still isn't clear to me.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0338",
+    "es": "¿Me lo puedes explicar con un ejemplo concreto?",
+    "en": "Can you explain it with a concrete example?",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0339",
+    "es": "Esto me viene genial para practicar.",
+    "en": "This is perfect for me to practice with.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0340",
+    "es": "¿Se nota mucho mi acento?",
+    "en": "Is my accent really noticeable?",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0341",
+    "es": "A veces entiendo todo y a veces no pillo ni la mitad.",
+    "en": "Sometimes I understand everything and sometimes I don't catch half of it.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0342",
+    "es": "Prefiero que me corrijas cuando me equivoque.",
+    "en": "I'd rather you correct me when I mess up.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0343",
+    "es": "¿Puedes hablarme como le hablarías a un amigo?",
+    "en": "Can you talk to me the way you'd talk to a friend?",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0344",
+    "es": "Esa frase me va a servir un montón.",
+    "en": "That phrase is going to be really useful for me.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0345",
+    "es": "Todavía se me traba la lengua con algunas palabras.",
+    "en": "My tongue still gets tied on some words.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0346",
+    "es": "¿Me grabas un audio para practicar la entonación?",
+    "en": "Can you record me an audio so I can practice the intonation?",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0347",
+    "es": "No me salía la frase en el momento.",
+    "en": "I couldn't get the phrase out in the moment.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0348",
+    "es": "Me suena natural; me la voy a aprender tal cual.",
+    "en": "It sounds natural; I'm going to learn it as-is.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0349",
+    "es": "¿Hay una forma más coloquial de decir lo mismo?",
+    "en": "Is there a more colloquial way to say the same thing?",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0350",
+    "es": "Eso en mi país se diría un poco distinto.",
+    "en": "In my country that would be said a bit differently.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0351",
+    "es": "Me ayuda mucho oír la frase despacio primero.",
+    "en": "It helps me a lot to hear the phrase slowly first.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0352",
+    "es": "¿Me dejas el asiento junto a la ventana?",
+    "en": "Can I have the seat by the window?",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0353",
+    "es": "¿Este tren para en todas las estaciones?",
+    "en": "Does this train stop at every station?",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0354",
+    "es": "Me han cambiado la puerta de embarque a última hora.",
+    "en": "They changed my gate at the last minute.",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0355",
+    "es": "¿Dónde recojo el equipaje?",
+    "en": "Where do I pick up my bags?",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0356",
+    "es": "¿Hay transporte público a esta hora?",
+    "en": "Is there public transport at this hour?",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0357",
+    "es": "El GPS me está llevando por un camino raro.",
+    "en": "The GPS is taking me on a weird route.",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0358",
+    "es": "¿Me puedes recomendar un sitio decente para comer cerca?",
+    "en": "Can you recommend a decent place to eat nearby?",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0359",
+    "es": "No me funciona la tarjeta en este cajero.",
+    "en": "My card isn't working in this ATM.",
+    "level": "medium",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "id": "p0360",
+    "es": "¿Nos vemos el viernes o lo dejamos en el aire?",
+    "en": "Are we meeting Friday, or are we leaving it open?",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0361",
+    "es": "Si se complica, cancelamos sin drama.",
+    "en": "If it gets complicated, we cancel — no drama.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0362",
+    "es": "Ponlo en el calendario para que no se nos olvide.",
+    "en": "Put it on the calendar so we don't forget.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0363",
+    "es": "¿Quedamos en un sitio a mitad de camino?",
+    "en": "Shall we meet somewhere halfway?",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0364",
+    "es": "Llego unos diez minutos tarde; no empecéis sin mí… o sí.",
+    "en": "I'll be about ten minutes late; don't start without me… or do.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0365",
+    "es": "Si no te escribo antes, nos vemos allí.",
+    "en": "If I don't text before, see you there.",
+    "level": "medium",
+    "tags": [
+      "plans"
+    ]
+  },
+  {
+    "id": "p0366",
+    "es": "El niño se durmió en el sofá.",
+    "en": "The kid fell asleep on the couch.",
+    "level": "medium",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "p0367",
+    "es": "¿Bajaste la calefacción al salir?",
+    "en": "Did you turn down the heat when you left?",
+    "level": "medium",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "p0368",
+    "es": "Se me quemó la comida por contestar el teléfono.",
+    "en": "I burned the food because I answered the phone.",
+    "level": "medium",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "p0369",
+    "es": "¿Quién dejó la luz del pasillo encendida?",
+    "en": "Who left the hallway light on?",
+    "level": "medium",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "p0370",
+    "es": "Hay que cambiar el filtro del aire acondicionado.",
+    "en": "We need to change the AC filter.",
+    "level": "medium",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "id": "p0371",
+    "es": "No me gusta cuando me cortan a mitad de frase.",
+    "en": "I don't like being cut off mid-sentence.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0372",
+    "es": "Necesito que me escuches sin interrumpir un momento.",
+    "en": "I need you to listen without interrupting for a moment.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0373",
+    "es": "Me siento pasado por alto en esta conversación.",
+    "en": "I feel overlooked in this conversation.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0374",
+    "es": "Gracias por decirlo con tacto.",
+    "en": "Thanks for saying it tactfully.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0375",
+    "es": "Me alivia oírte decir eso.",
+    "en": "It relieves me to hear you say that.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0376",
+    "es": "¿Me firmas aquí y aquí, por favor?",
+    "en": "Sign here and here, please?",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0377",
+    "es": "Necesito una copia para mis archivos.",
+    "en": "I need a copy for my records.",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0378",
+    "es": "¿Cuánto tarda el trámite aproximadamente?",
+    "en": "Roughly how long does the process take?",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0379",
+    "es": "Me pidieron un documento que no traigo encima.",
+    "en": "They asked for a document I don't have on me.",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0380",
+    "es": "¿Se puede hacer online o hay que ir en persona?",
+    "en": "Can it be done online or do you have to go in person?",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0381",
+    "es": "Estoy hasta las narices de la misma excusa.",
+    "en": "I'm fed up with the same excuse.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0382",
+    "es": "Me tiene harto este vaivén.",
+    "en": "I'm sick of this back-and-forth.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0383",
+    "es": "Hoy no tengo paciencia para tonterías.",
+    "en": "I don't have patience for nonsense today.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0384",
+    "es": "Me estás sacando de quicio.",
+    "en": "You're driving me up the wall.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0385",
+    "es": "Bajemos un cambio, por favor.",
+    "en": "Let's take it down a notch, please.",
+    "level": "medium",
+    "tags": [
+      "feelings"
+    ]
+  },
+  {
+    "id": "p0386",
+    "es": "¿Me pasas la sal y la pimienta?",
+    "en": "Pass the salt and pepper?",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0387",
+    "es": "Está buenísimo; me tienes que pasar la receta.",
+    "en": "It's delicious — you have to give me the recipe.",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0388",
+    "es": "Me pido lo mismo que él/ella.",
+    "en": "I'll have the same as him/her.",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0389",
+    "es": "¿Me pones un poco más de salsa al lado?",
+    "en": "Can I get a little more sauce on the side?",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0390",
+    "es": "La cuenta, por favor, cuando puedas.",
+    "en": "The check, please, whenever you can.",
+    "level": "medium",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "id": "p0391",
+    "es": "No me funciona el código QR de la entrada.",
+    "en": "The ticket QR code isn't working for me.",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0392",
+    "es": "¿Hay descuento para estudiantes o mayores?",
+    "en": "Is there a student or senior discount?",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0393",
+    "es": "Las entradas se agotaron en minutos.",
+    "en": "Tickets sold out in minutes.",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0394",
+    "es": "¿Se puede entrar y salir con el mismo boleto?",
+    "en": "Can you leave and come back on the same ticket?",
+    "level": "medium",
+    "tags": [
+      "logistics"
+    ]
+  },
+  {
+    "id": "p0395",
+    "es": "Me parece una buena oportunidad si no te quema.",
+    "en": "It seems like a good opportunity if it doesn't burn you out.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0396",
+    "es": "No te cases con la primera idea que se te ocurra.",
+    "en": "Don't marry the first idea that comes to you.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0397",
+    "es": "Hay que ver el panorama completo antes de decidir.",
+    "en": "You have to see the full picture before deciding.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0398",
+    "es": "A veces lo perfecto es enemigo de lo bueno.",
+    "en": "Sometimes perfect is the enemy of good.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0399",
+    "es": "Si funciona, no lo toques… salvo que sea necesario.",
+    "en": "If it works, don't touch it… unless you have to.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0400",
+    "es": "¿Me dejas tu paraguas? Te lo devuelvo mañana.",
+    "en": "Can I borrow your umbrella? I'll return it tomorrow.",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0401",
+    "es": "¿Me recoges en la esquina de siempre?",
+    "en": "Can you pick me up at the usual corner?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0402",
+    "es": "¿Me avisas si cambian el plan?",
+    "en": "Will you let me know if the plan changes?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0403",
+    "es": "¿Me mandas una foto del letrero para ubicarme?",
+    "en": "Can you send me a photo of the sign so I can find it?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0404",
+    "es": "El examen me salió regular; podría haber estudiado más.",
+    "en": "The exam went so-so; I could have studied more.",
+    "level": "medium",
+    "tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "p0405",
+    "es": "¿Me pasas tus apuntes de la clase de ayer?",
+    "en": "Can you send me your notes from yesterday's class?",
+    "level": "medium",
+    "tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "p0406",
+    "es": "No entiendo este ejercicio ni aunque lo lea diez veces.",
+    "en": "I don't understand this exercise even if I read it ten times.",
+    "level": "medium",
+    "tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "p0407",
+    "es": "¿El profesor subió las notas al campus virtual?",
+    "en": "Did the teacher post the grades on the online portal?",
+    "level": "medium",
+    "tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "p0408",
+    "es": "Mañana tengo presentación y todavía no ensayé en voz alta.",
+    "en": "I have a presentation tomorrow and I still haven't practiced out loud.",
+    "level": "medium",
+    "tags": [
+      "school"
+    ]
+  },
+  {
+    "id": "p0409",
+    "es": "¿Me puedes cubrir un rato? Vuelvo enseguida.",
+    "en": "Can you cover for me a bit? I'll be right back.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0410",
+    "es": "Eso no estaba en el alcance original del proyecto.",
+    "en": "That wasn't in the original project scope.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0411",
+    "es": "¿Quién da el visto bueno final?",
+    "en": "Who gives final approval?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0412",
+    "es": "Hay que alinear expectativas antes de seguir.",
+    "en": "We need to align expectations before continuing.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0413",
+    "es": "Lo dejamos documentado para que no se pierda el contexto.",
+    "en": "We'll document it so the context doesn't get lost.",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0414",
+    "es": "No me gusta conducir de noche con lluvia.",
+    "en": "I don't like driving at night in the rain.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0415",
+    "es": "Se me cerró el carril y tuve que dar un rodeo.",
+    "en": "My lane closed and I had to take a detour.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0416",
+    "es": "El semáforo se quedó en rojo una eternidad.",
+    "en": "The light stayed red forever.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0417",
+    "es": "Casi pierdo el autobús por un minuto.",
+    "en": "I almost missed the bus by a minute.",
+    "level": "medium",
+    "tags": [
+      "daily"
+    ]
+  },
+  {
+    "id": "p0418",
+    "es": "¿Me dejas elegir la serie esta noche?",
+    "en": "Can I pick the show tonight?",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0419",
+    "es": "Ponlo en pausa; voy a por agua.",
+    "en": "Pause it; I'm getting water.",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0420",
+    "es": "Este capítulo se me hizo eterno.",
+    "en": "This episode felt endless to me.",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0421",
+    "es": "¿Has visto la última temporada o te hago spoiler sin querer?",
+    "en": "Have you seen the latest season, or am I about to spoil it?",
+    "level": "medium",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "id": "p0422",
+    "es": "Me parece una tontería pelear por eso.",
+    "en": "It seems silly to fight over that.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0423",
+    "es": "No vale la pena amargarse la tarde.",
+    "en": "It's not worth ruining the afternoon over.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0424",
+    "es": "A veces hay que ceder un poco para avanzar.",
+    "en": "Sometimes you have to give a little to move forward.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0425",
+    "es": "No todo se soluciona hablando, pero ayuda.",
+    "en": "Not everything is fixed by talking, but it helps.",
+    "level": "medium",
+    "tags": [
+      "opinion"
+    ]
+  },
+  {
+    "id": "p0426",
+    "es": "¿Me firmas el acuse de recibo, por favor?",
+    "en": "Can you sign the acknowledgment of receipt, please?",
+    "level": "medium",
+    "tags": [
+      "work"
+    ]
+  },
+  {
+    "id": "p0427",
+    "es": "El sistema se cayó justo cuando iba a enviar.",
+    "en": "The system went down right when I was about to send.",
+    "level": "medium",
+    "tags": [
+      "work",
+      "digital"
+    ]
+  },
+  {
+    "id": "p0428",
+    "es": "¿Puedes probar en modo incógnito a ver si carga?",
+    "en": "Can you try incognito mode to see if it loads?",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0429",
+    "es": "Borra la caché y prueba otra vez.",
+    "en": "Clear the cache and try again.",
+    "level": "medium",
+    "tags": [
+      "digital"
+    ]
+  },
+  {
+    "id": "p0430",
+    "es": "¿Me compartes el acceso a la carpeta?",
+    "en": "Can you share folder access with me?",
+    "level": "medium",
+    "tags": [
+      "digital",
+      "work"
+    ]
+  },
+  {
+    "id": "p0431",
+    "es": "Hoy me levanté con el pie izquierdo.",
+    "en": "I got up on the wrong side of the bed today.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0432",
+    "es": "No le busques tres pies al gato.",
+    "en": "Don't overcomplicate it. / Don't split hairs.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0433",
+    "es": "Está hecho un mar de dudas.",
+    "en": "He's full of doubts. / He's all at sea.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0434",
+    "es": "Me importa un pepino.",
+    "en": "I couldn't care less.",
+    "level": "medium",
+    "tags": [
+      "idiom",
+      "colloquial"
+    ]
+  },
+  {
+    "id": "p0435",
+    "es": "Se armó un lío de padres y señores.",
+    "en": "It turned into a huge mess.",
+    "level": "medium",
+    "tags": [
+      "idiom"
+    ]
+  },
+  {
+    "id": "p0436",
+    "es": "¿Me dejas tu opinión sincera sobre este texto?",
+    "en": "Can I get your honest opinion on this text?",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0437",
+    "es": "Si ves algo raro, dímelo sin filtro.",
+    "en": "If you see anything off, tell me straight.",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0438",
+    "es": "No me endulces la respuesta; prefiero la verdad.",
+    "en": "Don't sugarcoat it; I prefer the truth.",
+    "level": "medium",
+    "tags": [
+      "request"
+    ]
+  },
+  {
+    "id": "p0439",
+    "es": "Estoy practicando diez frases nuevas por semana.",
+    "en": "I'm practicing ten new phrases a week.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0440",
+    "es": "Si no las uso, se me olvidan en dos días.",
+    "en": "If I don't use them, I forget them in two days.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0441",
+    "es": "Me ayuda oírlas despacio y luego a velocidad normal.",
+    "en": "It helps me to hear them slowly and then at normal speed.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0442",
+    "es": "Quiero frases de verdad, no de libro infantil.",
+    "en": "I want real phrases, not kids'-book ones.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  },
+  {
+    "id": "p0443",
+    "es": "Cuando las entiendo al vuelo, sé que van quedando.",
+    "en": "When I understand them on the fly, I know they're sticking.",
+    "level": "medium",
+    "tags": [
+      "learning"
+    ]
+  }
+]
